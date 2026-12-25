@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lê Phú Thuận — Hồ sơ cá nhân (CV)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=block"
+      rel="stylesheet"
+    />
+    <style>
+      /* =====================================================================
+         CV DESIGN SYSTEM — Professional Minimalism x Quiet Luxury x Editorial
+         Palette: Deep Navy (#1B2A3D) · Sage Green (#6B7C68) · Warm White (#FAF9F6)
+         Format: 1-Page A4 (210mm x 297mm)
+         ===================================================================== */
+      :root {
+        --navy: #1b2a3d;
+        --navy-soft: #2e3e52;
+        --ink: #252d35;
+        --muted: #58636d;
+        --sage: #6b7c68;
+        --sage-dark: #4d5d4a;
+        --sage-tint: #eff2ec;
+        --warm-white: #faf9f6;
+        --rule: #d6ddd3;
+        --rule-strong: #1b2a3d;
+      }
+
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html,
+      body {
+        background-color: #e8e7e1;
+        color: var(--ink);
+        font-family: "Be Vietnam Pro", "Segoe UI", Arial, sans-serif;
+        font-size: 8.65pt;
+        line-height: 1.44;
+        -webkit-font-smoothing: antialiased;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      /* Trang A4 chuẩn 1 trang */
+      .page {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 8mm auto;
+        padding: 11.5mm 15mm 10.5mm;
+        background-color: var(--warm-white);
+        box-shadow: 0 12px 36px rgba(27, 42, 61, 0.12);
+        position: relative;
+      }
+
+      /* Dải nhấn đầu trang (Deep Navy + Sage Green) */
+      .page::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 2.8mm;
+        background: var(--navy);
+      }
+
+      .page::after {
+        content: "";
+        position: absolute;
+        top: 2.8mm;
+        left: 0;
+        width: 58mm;
+        height: 0.9mm;
+        background: var(--sage);
+      }
+
+      /* ---------------------------------------------------------------------
+         HEADER — THÔNG TIN CÁ NHÂN
+         --------------------------------------------------------------------- */
+      .cv-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 9mm;
+        padding-top: 1.2mm;
+        padding-bottom: 4.2mm;
+        border-bottom: 1.1pt solid var(--rule-strong);
+      }
+
+      .header-main {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .header-kicker {
+        font-size: 7.4pt;
+        font-weight: 600;
+        letter-spacing: 0.5pt;
+        text-transform: uppercase;
+        color: var(--sage-dark);
+        margin-bottom: 1.4mm;
+      }
+
+      .candidate-name {
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: 23pt;
+        font-weight: 700;
+        line-height: 1.08;
+        color: var(--navy);
+        margin-bottom: 1.5mm;
+      }
+
+      .candidate-role {
+        font-size: 9.4pt;
+        font-weight: 500;
+        color: var(--navy-soft);
+        margin-bottom: 3.2mm;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: auto auto;
+        justify-content: start;
+        column-gap: 8mm;
+        row-gap: 1.2mm;
+        font-size: 8.3pt;
+        color: var(--ink);
+      }
+
+      .contact-item {
+        display: flex;
+        align-items: baseline;
+        gap: 2mm;
+        white-space: nowrap;
+      }
+
+      .contact-label {
+        font-size: 7.1pt;
+        font-weight: 600;
+        letter-spacing: 0.3pt;
+        text-transform: uppercase;
+        color: var(--sage-dark);
+        min-width: 18mm;
+      }
+
+      .contact-link {
+        color: var(--navy);
+        border-bottom: 0.5pt solid var(--rule);
+      }
+
+      .portrait-box {
+        width: 24.5mm;
+        height: 30.6mm;
+        flex-shrink: 0;
+        border-radius: 2mm;
+        overflow: hidden;
+        border: 0.8pt solid var(--rule);
+        background-color: var(--sage-tint);
+        margin-top: 0.4mm;
+      }
+
+      .portrait-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 16%;
+        display: block;
+      }
+
+      /* ---------------------------------------------------------------------
+         KHỐI CHUNG CHO 4 MỤC CHÍNH
+         --------------------------------------------------------------------- */
+      .cv-section {
+        margin-top: 4.8mm;
+      }
+
+      .section-head {
+        display: flex;
+        align-items: baseline;
+        gap: 2.6mm;
+        margin-bottom: 2.2mm;
+        padding-bottom: 1mm;
+        border-bottom: 0.75pt solid var(--rule);
+      }
+
+      .section-num {
+        font-size: 7.4pt;
+        font-weight: 700;
+        letter-spacing: 0.4pt;
+        color: var(--sage-dark);
+      }
+
+      .section-title {
+        font-size: 9pt;
+        font-weight: 700;
+        letter-spacing: 0.6pt;
+        text-transform: uppercase;
+        color: var(--navy);
+      }
+
+      /* ---------------------------------------------------------------------
+         01. GIỚI THIỆU BẢN THÂN
+         --------------------------------------------------------------------- */
+      .summary-text {
+        font-size: 8.6pt;
+        color: var(--ink);
+        line-height: 1.5;
+      }
+
+      /* ---------------------------------------------------------------------
+         02. HỌC VẤN
+         --------------------------------------------------------------------- */
+      .edu-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 4mm;
+        margin-bottom: 1mm;
+      }
+
+      .edu-school {
+        font-size: 9.7pt;
+        font-weight: 700;
+        color: var(--navy);
+      }
+
+      .edu-period {
+        font-size: 8.3pt;
+        font-weight: 600;
+        color: var(--sage-dark);
+        white-space: nowrap;
+      }
+
+      .edu-sub {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 4mm;
+        font-size: 8.8pt;
+        color: var(--navy-soft);
+        margin-bottom: 1.4mm;
+      }
+
+      .edu-gpa {
+        font-size: 8.6pt;
+        font-weight: 700;
+        color: var(--navy);
+        background-color: var(--sage-tint);
+        border: 0.6pt solid var(--rule);
+        border-radius: 1.2mm;
+        padding: 0.4mm 2.2mm;
+        white-space: nowrap;
+      }
+
+      .edu-coursework {
+        font-size: 8.5pt;
+        color: var(--muted);
+        line-height: 1.48;
+      }
+
+      .edu-coursework strong {
+        color: var(--ink);
+        font-weight: 600;
+      }
+
+      /* ---------------------------------------------------------------------
+         03. KỸ NĂNG
+         --------------------------------------------------------------------- */
+      .skills-list {
+        display: flex;
+        flex-direction: column;
+        gap: 1.4mm;
+      }
+
+      .skill-row {
+        display: grid;
+        grid-template-columns: 36mm 1fr;
+        gap: 3mm;
+        align-items: baseline;
+        font-size: 8.5pt;
+      }
+
+      .skill-group {
+        font-weight: 600;
+        color: var(--navy);
+      }
+
+      .skill-items {
+        color: var(--ink);
+      }
+
+      /* ---------------------------------------------------------------------
+         04. DỰ ÁN TIÊU BIỂU
+         --------------------------------------------------------------------- */
+      .projects-list {
+        display: flex;
+        flex-direction: column;
+        gap: 3.8mm;
+      }
+
+      .project-item {
+        padding-left: 3.2mm;
+        border-left: 1.5pt solid var(--sage);
+      }
+
+      .project-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 3mm;
+        margin-bottom: 0.6mm;
+      }
+
+      .project-name {
+        font-size: 9.4pt;
+        font-weight: 700;
+        color: var(--navy);
+      }
+
+      .project-role-tag {
+        font-size: 7.9pt;
+        font-weight: 500;
+        color: var(--sage-dark);
+        white-space: nowrap;
+      }
+
+      .project-meta {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 3mm;
+        font-size: 8pt;
+        color: var(--muted);
+        margin-bottom: 1.2mm;
+      }
+
+      .project-tech strong {
+        color: var(--navy-soft);
+        font-weight: 600;
+      }
+
+      .project-links {
+        display: flex;
+        gap: 3.6mm;
+        white-space: nowrap;
+      }
+
+      .project-links a {
+        color: var(--navy);
+        font-weight: 600;
+        border-bottom: 0.5pt solid var(--sage);
+      }
+
+      .project-bullets {
+        list-style-type: disc;
+        margin-left: 3.8mm;
+        display: flex;
+        flex-direction: column;
+        gap: 0.9mm;
+      }
+
+      .project-bullets li {
+        font-size: 8.35pt;
+        line-height: 1.44;
+        color: var(--ink);
+      }
+
+      .project-bullets li::marker {
+        color: var(--sage);
+        font-size: 7.2pt;
+      }
+
+      .project-bullets strong {
+        color: var(--navy);
+        font-weight: 600;
+      }
+
+      @media print {
+        html,
+        body {
+          background-color: var(--warm-white);
+        }
+
+        .page {
+          margin: 0;
+          box-shadow: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <!-- HEADER: THÔNG TIN CÁ NHÂN -->
+      <header class="cv-header">
+        <div class="header-main">
+          <p class="header-kicker">Hồ sơ cá nhân · Công nghệ Thông tin</p>
+          <h1 class="candidate-name">Lê Phú Thuận</h1>
+          <p class="candidate-role">
+            Sinh viên Công nghệ Thông tin · Định hướng Phát triển Phần mềm &amp;
+            Web
+          </p>
+
+          <div class="contact-grid">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <a href="mailto:lethuan3103@gmail.com" class="contact-link"
+                >lethuan3103@gmail.com</a
+              >
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/lethuan310333" class="contact-link"
+                >github.com/lethuan310333</a
+              >
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Điện thoại</span>
+              <span>0395 775 811</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Portfolio</span>
+              <a
+                href="https://lethuan310333.github.io/Portfolio/"
+                class="contact-link"
+                >lethuan310333.github.io/Portfolio</a
+              >
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Khu vực</span>
+              <span>Đà Nẵng, Việt Nam</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">LinkedIn</span>
+              <a
+                href="https://www.linkedin.com/in/ph%C3%BA-thu%E1%BA%ADn-133284194"
+                class="contact-link"
+                >linkedin.com/in/phú-thuận-133284194</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="portrait-box">
+          <img
+            src="../../images/portrait.jpg"
+            alt="Ảnh chân dung Lê Phú Thuận"
+          />
+        </div>
+      </header>
+
+      <!-- 01. GIỚI THIỆU BẢN THÂN -->
+      <section class="cv-section">
+        <div class="section-head">
+          <span class="section-num">01</span>
+          <h2 class="section-title">Giới thiệu bản thân</h2>
+        </div>
+        <p class="summary-text">
+          Sinh viên năm hai ngành Công nghệ Thông tin tại Trường Đại học Sư phạm
+          Kỹ thuật — Đại học Đà Nẵng. Mình tập trung rèn luyện nền tảng vững
+          chắc về tư duy lập trình, cơ sở dữ liệu và thiết kế web qua từng học
+          phần, luôn ưu tiên cách làm tỉ mỉ, mã nguồn gọn gàng và hướng tới xây
+          dựng các dự án web, phần mềm thực tế.
+        </p>
+      </section>
+
+      <!-- 02. HỌC VẤN -->
+      <section class="cv-section">
+        <div class="section-head">
+          <span class="section-num">02</span>
+          <h2 class="section-title">Học vấn</h2>
+        </div>
+        <div class="edu-top">
+          <h3 class="edu-school">
+            Trường Đại học Sư phạm Kỹ thuật — Đại học Đà Nẵng
+          </h3>
+          <span class="edu-period">09/2025 — 2030 (Dự kiến)</span>
+        </div>
+        <div class="edu-sub">
+          <span>Chuyên ngành: Công nghệ Thông tin (Sinh viên năm hai)</span>
+          <span class="edu-gpa">GPA hiện tại: 3.95 / 4.0</span>
+        </div>
+        <p class="edu-coursework">
+          <strong>Học phần nền tảng:</strong> Lập trình C, Cấu trúc dữ liệu
+          &amp; Giải thuật, Lập trình Hướng đối tượng (Java), Cơ sở dữ liệu (SQL
+          Server), Thiết kế Web.
+        </p>
+      </section>
+
+      <!-- 03. KỸ NĂNG -->
+      <section class="cv-section">
+        <div class="section-head">
+          <span class="section-num">03</span>
+          <h2 class="section-title">Kỹ năng</h2>
+        </div>
+        <div class="skills-list">
+          <div class="skill-row">
+            <span class="skill-group">Ngôn ngữ lập trình</span>
+            <span class="skill-items">C, Java (OOP), JavaScript, SQL</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-group">Phát triển Web</span>
+            <span class="skill-items"
+              >HTML5, CSS3 (Flexbox, Grid, Responsive)</span
+            >
+          </div>
+          <div class="skill-row">
+            <span class="skill-group">Cơ sở dữ liệu</span>
+            <span class="skill-items"
+              >SQL Server (SSMS) — thiết kế bảng, truy vấn cơ bản</span
+            >
+          </div>
+          <div class="skill-row">
+            <span class="skill-group">Công cụ</span>
+            <span class="skill-items">Git, GitHub, GitHub Pages, Eclipse</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-group">Ngoại ngữ</span>
+            <span class="skill-items"
+              >Tiếng Anh — Có khả năng đọc hiểu tài liệu kỹ thuật cơ bản</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- 04. DỰ ÁN TIÊU BIỂU -->
+      <section class="cv-section">
+        <div class="section-head">
+          <span class="section-num">04</span>
+          <h2 class="section-title">Dự án tiêu biểu</h2>
+        </div>
+
+        <div class="projects-list">
+          <!-- Dự án 1 -->
+          <article class="project-item">
+            <div class="project-top">
+              <h3 class="project-name">Trang Portfolio Cá Nhân</h3>
+              <span class="project-role-tag"
+                >Đồ án Thiết kế Web · Cá nhân</span
+              >
+            </div>
+            <div class="project-meta">
+              <span class="project-tech"
+                ><strong>Công nghệ:</strong> HTML5, CSS3, JavaScript, GitHub
+                Pages</span
+              >
+              <span class="project-links">
+                <a href="https://github.com/lethuan310333/Portfolio"
+                  >GitHub ↗</a
+                >
+                <a href="https://lethuan310333.github.io/Portfolio/">Demo ↗</a>
+              </span>
+            </div>
+            <ul class="project-bullets">
+              <li>
+                <strong>Mục tiêu &amp; Vai trò:</strong> Tự thiết kế và xây dựng
+                trang hồ sơ cá nhân theo phong cách tối giản để giới thiệu bản
+                thân, kỹ năng, dự án và quá trình học tập.
+              </li>
+              <li>
+                <strong>Chức năng chính:</strong> Giao diện responsive hiển thị
+                gọn trên nhiều thiết bị, chuyển đổi chế độ sáng/tối, lọc dự án
+                theo nhóm, hộp thoại xem chi tiết dự án và biểu mẫu liên hệ có
+                kiểm tra dữ liệu nhập.
+              </li>
+              <li>
+                <strong>Kết quả:</strong> Hoàn thiện trang web mạch lạc, dễ theo
+                dõi và xuất bản công khai trên GitHub Pages.
+              </li>
+            </ul>
+          </article>
+
+          <!-- Dự án 2 -->
+          <article class="project-item">
+            <div class="project-top">
+              <h3 class="project-name">
+                Ứng dụng Quản lý Ứng viên — Java OOP
+              </h3>
+              <span class="project-role-tag"
+                >Bài tập Lập trình OOP · Cá nhân</span
+              >
+            </div>
+            <div class="project-meta">
+              <span class="project-tech"
+                ><strong>Công nghệ:</strong> Java, Eclipse, GitHub</span
+              >
+              <span class="project-links">
+                <a href="https://github.com/lethuan310333/QuanLiUngCuVien"
+                  >GitHub ↗</a
+                >
+              </span>
+            </div>
+            <ul class="project-bullets">
+              <li>
+                <strong>Mục tiêu &amp; Vai trò:</strong> Tự phân tích bài toán
+                và xây dựng chương trình quản lý hồ sơ cho 3 nhóm ứng viên (có
+                kinh nghiệm, mới tốt nghiệp và thực tập sinh) theo hướng đối
+                tượng.
+              </li>
+              <li>
+                <strong>Chức năng chính:</strong> Tổ chức phân lớp rõ ràng theo
+                tính kế thừa và đa hình; hỗ trợ thêm mới có kiểm tra trùng mã,
+                xem danh sách, tìm kiếm và xóa ứng viên theo mã.
+              </li>
+              <li>
+                <strong>Kết quả:</strong> Hoàn thành chương trình quản lý gọn
+                gàng, dễ mở rộng và lưu trữ đầy đủ mã nguồn trên GitHub.
+              </li>
+            </ul>
+          </article>
+
+          <!-- Dự án 3 -->
+          <article class="project-item">
+            <div class="project-top">
+              <h3 class="project-name">Thiệp Chúc Mừng 20/10</h3>
+              <span class="project-role-tag"
+                >Dự án cá nhân · Triển khai thực tế</span
+              >
+            </div>
+            <div class="project-meta">
+              <span class="project-tech"
+                ><strong>Công nghệ:</strong> HTML5, CSS3, JavaScript, GitHub
+                Pages</span
+              >
+              <span class="project-links">
+                <a href="https://github.com/lethuan310333/20_10cuachiem"
+                  >GitHub ↗</a
+                >
+                <a href="https://lethuan310333.github.io/20_10cuachiem/"
+                  >Demo ↗</a
+                >
+              </span>
+            </div>
+            <ul class="project-bullets">
+              <li>
+                <strong>Mục tiêu &amp; Vai trò:</strong> Tự lên ý tưởng, thiết
+                kế và lập trình trang thiệp chúc mừng điện tử tối ưu cho màn
+                hình điện thoại để chia sẻ nhanh qua đường dẫn.
+              </li>
+              <li>
+                <strong>Chức năng chính:</strong> Trải nghiệm mở phong bì tương
+                tác, hiển thị lời chúc riêng kèm hiệu ứng nhẹ nhàng và thư viện
+                ảnh kỷ niệm.
+              </li>
+              <li>
+                <strong>Kết quả:</strong> Triển khai lên GitHub Pages và sử dụng
+                thực tế để gửi tặng bạn bè nhân dịp 20/10.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

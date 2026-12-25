@@ -17,7 +17,6 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- PHẦN ĐẦU TRANG & MENU -->
     <header class="site-header">
       <div class="container header-inner">
         <a href="#top" class="brand">LÊ THUẬN<span>.</span></a>
@@ -32,6 +31,9 @@
         </nav>
 
         <div class="header-controls">
+          <button type="button" class="theme-btn" id="theme-toggle">
+            ☾ Tối
+          </button>
           <a
             href="assets/documents/Le-Phu-Thuan-CV.pdf"
             class="btn-cv"
@@ -52,12 +54,11 @@
       </div>
     </header>
 
-    <!-- NỘI DUNG CHÍNH -->
     <main id="top">
-      <!-- 00. GIỚI THIỆU NGẮN (HERO) -->
+      <!-- 00. GIỚI THIỆU ĐẦU TRANG -->
       <section class="hero">
         <div class="container hero-layout">
-          <div class="hero-editorial">
+          <div>
             <p class="eyebrow">Xin chào, tôi là</p>
             <h1 class="hero-name">Lê Phú <br /><em>Thuận</em><span>.</span></h1>
             <p class="hero-tagline">
@@ -65,8 +66,9 @@
             </p>
             <p class="hero-summary">
               Không chạy theo sự cầu kỳ không cần thiết. Chọn làm từng bước cho
-              rõ ràng và giữ được nhịp của riêng mình - trong code, trong việc
-              học lẫn ngoài đời.
+              rõ ràng và giữ được nhịp của riêng mình — trong code, trong việc
+              học lẫn ngoài đời. Hiện mình tập trung vào lập trình, cơ sở dữ
+              liệu và thiết kế web.
             </p>
             <div class="hero-actions">
               <a href="#works" class="action-primary">Xem dự án tiêu biểu ↗</a>
@@ -76,7 +78,12 @@
 
           <figure class="hero-portrait">
             <div class="portrait-frame">
-              <img src="images/portrait.png" alt="Chân dung cá nhân" />
+              <img
+                src="images/portrait.jpg"
+                alt="Chân dung cá nhân Lê Phú Thuận"
+                width="900"
+                height="1125"
+              />
             </div>
             <figcaption class="portrait-caption">
               <span>Đà Nẵng, Việt Nam</span>
@@ -86,20 +93,20 @@
         </div>
       </section>
 
-      <!-- 01. VỀ BẢN THÂN -->
-      <section class="section about" id="about">
+      <!-- 01. GIỚI THIỆU BẢN THÂN -->
+      <section class="section" id="about">
         <div class="container">
           <div class="section-index">01 — Giới thiệu</div>
 
           <div class="about-layout">
-            <div class="about-heading-col">
+            <div>
               <h2 class="section-heading">Một chút <em>về bản thân.</em></h2>
               <blockquote class="pull-quote">
                 “Làm chắc từng bước nhỏ trước khi nghĩ đến những bước đi xa.”
               </blockquote>
             </div>
 
-            <div class="about-body-col">
+            <div>
               <p class="lead-paragraph">
                 Mình là một sinh viên năm hai ngành Công nghệ Thông tin tại
                 Trường Đại học Sư phạm Kỹ thuật — Đại học Đà Nẵng. Mình không
@@ -115,7 +122,6 @@
                 làm với dữ liệu, mình luôn ưu tiên sự gọn gàng, mạch lạc để làm
                 chắc từng bước và đi xa hơn về sau.
               </p>
-
               <p class="body-paragraph">
                 <strong>Điểm mạnh:</strong> Tỉ mỉ, cẩn thận khi kiểm tra lỗi;
                 chăm chỉ và kiên trì học từng bước chắc chắn.
@@ -123,7 +129,7 @@
               <p class="body-paragraph">
                 <strong>Mục tiêu ngắn hạn:</strong> Nắm vững lập trình hướng đối
                 tượng với Java, hoàn thành tốt các môn lập trình và cơ sở dữ
-                liệu trong năm học tới.
+                liệu trong năm học này.
               </p>
 
               <dl class="facts-strip">
@@ -154,46 +160,75 @@
       </section>
 
       <!-- 02. KỸ NĂNG -->
-      <section class="section skills" id="skills">
+      <section class="section" id="skills">
         <div class="container">
           <div class="skills-intro">
             <div class="section-index">02 — Năng lực</div>
             <h2 class="section-heading">Kỹ năng &amp; <em>Thực hành.</em></h2>
+            <p class="skills-note">
+              Mức độ tự đánh giá cá nhân dựa trên quá trình học tập và thực hành
+              hiện tại.
+            </p>
           </div>
 
           <div class="skills-columns">
-            <div class="skill-block">
+            <div>
               <div class="skill-block-head">
                 <h3>Kỹ năng chuyên môn</h3>
                 <span>Nền tảng kỹ thuật đã học và áp dụng</span>
               </div>
               <ul class="ledger-list">
                 <li>
-                  <span class="ledger-title">Lập trình C</span>
+                  <div class="ledger-head">
+                    <span class="ledger-title">Lập trình C</span>
+                    <span class="skill-level">Khá</span>
+                  </div>
                   <span class="ledger-note">
                     Tư duy thuật toán, cấu trúc dữ liệu, con trỏ và xử lý tệp
                   </span>
                 </li>
                 <li>
-                  <span class="ledger-title">SQL &amp; Thiết kế CSDL</span>
+                  <div class="ledger-head">
+                    <span class="ledger-title">SQL &amp; Thiết kế CSDL</span>
+                    <span class="skill-level">Khá</span>
+                  </div>
                   <span class="ledger-note">
                     Phân tích ERD, chuẩn hóa, truy vấn và thủ tục trên SSMS
                   </span>
                 </li>
                 <li>
-                  <span class="ledger-title">Java (OOP)</span>
+                  <div class="ledger-head">
+                    <span class="ledger-title">Java (OOP)</span>
+                    <span class="skill-level">Cơ bản</span>
+                  </div>
                   <span class="ledger-note">
                     Kế thừa, đa hình, trừu tượng hóa và quản lý lớp đối tượng
                   </span>
                 </li>
                 <li>
-                  <span class="ledger-title">HTML5 &amp; CSS3</span>
+                  <div class="ledger-head">
+                    <span class="ledger-title">HTML5 &amp; CSS3</span>
+                    <span class="skill-level">Khá</span>
+                  </div>
                   <span class="ledger-note">
                     Cấu trúc ngữ nghĩa, Flexbox, CSS Grid và giao diện chuẩn
                   </span>
                 </li>
                 <li>
-                  <span class="ledger-title">Git &amp; GitHub</span>
+                  <div class="ledger-head">
+                    <span class="ledger-title">JavaScript</span>
+                    <span class="skill-level">Cơ bản</span>
+                  </div>
+                  <span class="ledger-note">
+                    Thao tác DOM, xử lý sự kiện, kiểm tra biểu mẫu và
+                    localStorage
+                  </span>
+                </li>
+                <li>
+                  <div class="ledger-head">
+                    <span class="ledger-title">Git &amp; GitHub</span>
+                    <span class="skill-level">Cơ bản</span>
+                  </div>
                   <span class="ledger-note">
                     Quản lý phiên bản và lưu trữ mã nguồn
                   </span>
@@ -201,41 +236,56 @@
               </ul>
             </div>
 
-            <div class="skill-block">
+            <div>
               <div class="skill-block-head">
                 <h3>Kỹ năng bổ trợ</h3>
                 <span>Rèn luyện qua đồ án và công việc thực tế</span>
               </div>
               <ul class="ledger-list">
                 <li>
-                  <span class="ledger-title"
-                    >Phân tích &amp; Giải quyết vấn đề</span
-                  >
+                  <div class="ledger-head">
+                    <span class="ledger-title"
+                      >Phân tích &amp; Giải quyết vấn đề</span
+                    >
+                    <span class="skill-level">Khá</span>
+                  </div>
                   <span class="ledger-note">
                     Chia nhỏ yêu cầu bài toán, khoanh vùng lỗi và xử lý từng
                     bước
                   </span>
                 </li>
                 <li>
-                  <span class="ledger-title">Sắp xếp &amp; Tổ chức</span>
+                  <div class="ledger-head">
+                    <span class="ledger-title">Sắp xếp &amp; Tổ chức</span>
+                    <span class="skill-level">Khá</span>
+                  </div>
                   <span class="ledger-note">
                     Quản lý file bài tập và mã nguồn gọn gàng
                   </span>
                 </li>
                 <li>
-                  <span class="ledger-title">Học nhóm &amp; Trao đổi</span>
+                  <div class="ledger-head">
+                    <span class="ledger-title">Học nhóm &amp; Trao đổi</span>
+                    <span class="skill-level">Khá</span>
+                  </div>
                   <span class="ledger-note">
                     Trao đổi bài tập, chia việc và hỗ trợ bạn học
                   </span>
                 </li>
                 <li>
-                  <span class="ledger-title">Quản lý thời gian</span>
+                  <div class="ledger-head">
+                    <span class="ledger-title">Quản lý thời gian</span>
+                    <span class="skill-level">Cơ bản</span>
+                  </div>
                   <span class="ledger-note">
                     Cân đối lịch học đại học, tự nghiên cứu và làm thêm
                   </span>
                 </li>
                 <li>
-                  <span class="ledger-title">Tỉ mỉ &amp; Cẩn thận</span>
+                  <div class="ledger-head">
+                    <span class="ledger-title">Tỉ mỉ &amp; Cẩn thận</span>
+                    <span class="skill-level">Khá</span>
+                  </div>
                   <span class="ledger-note">
                     Chú ý từng chi tiết nhỏ, rà soát kỹ lỗi và dữ liệu trước khi
                     hoàn thành
@@ -248,7 +298,7 @@
       </section>
 
       <!-- 03. DỰ ÁN TIÊU BIỂU -->
-      <section class="section works" id="works">
+      <section class="section" id="works">
         <div class="container">
           <div class="works-top">
             <div>
@@ -269,22 +319,24 @@
                 class="filter-tab"
                 data-filter="application"
               >
-                Ứng dụng &amp; CSDL
+                Ứng dụng (01)
               </button>
               <button type="button" class="filter-tab" data-filter="website">
-                Website
+                Website (02)
               </button>
             </div>
           </div>
 
           <div class="works-showcase">
-            <!-- Dự án 1 (Nổi bật): Portfolio cá nhân -->
-            <article class="work-item work-lead" data-category="website">
+            <!-- Dự án 1 -->
+            <article class="work-item" data-category="website">
               <div class="work-media">
                 <img
-                  src="images/portfolio.png"
+                  src="images/portfolio.jpg"
                   alt="Giao diện trang Portfolio cá nhân của Lê Thuận"
                   class="work-image"
+                  width="1200"
+                  height="900"
                 />
                 <div class="work-plate">
                   <span class="plate-number">01</span>
@@ -299,122 +351,144 @@
                   và quá trình học tập theo bố cục tối giản, dễ đọc.
                 </p>
                 <p class="work-role">
-                  <strong>Vai trò &amp; Công việc:</strong> Thực hiện độc lập —
-                  thiết kế bố cục, viết HTML5/CSS3 thuần và căn chỉnh giao diện
-                  đa màn hình.
+                  <strong>Vai trò &amp; Công việc:</strong> Thực hiện cá nhân —
+                  thiết kế bố cục, viết HTML5/CSS3/JavaScript thuần và căn chỉnh
+                  giao diện đa màn hình.
                 </p>
                 <p class="work-role">
                   <strong>Công nghệ sử dụng:</strong> HTML5, CSS3, JavaScript
                 </p>
                 <div class="work-actions">
+                  <button
+                    type="button"
+                    class="work-trigger"
+                    data-project="portfolio"
+                  >
+                    Xem chi tiết
+                  </button>
                   <a
-                    href="https://github.com/lethuan310333"
+                    href="https://github.com/lethuan310333/Portfolio"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="work-link"
-                    >Xem chi tiết ↗</a
+                    >Mã nguồn ↗</a
                   >
                 </div>
               </div>
             </article>
 
-            <!-- Hàng 2 dự án phụ -->
-            <div class="works-secondary-row">
-              <!-- Dự án 2: Web 20/10 -->
-              <article class="work-item" data-category="website">
-                <div class="work-media work-compact">
-                  <img
-                    src="images/20_10.png"
-                    alt="Giao diện trang web chúc mừng 20/10"
-                    class="work-image"
-                  />
-                  <div class="work-plate">
-                    <span class="plate-number">02</span>
-                    <span class="plate-label">20/10 GREETING WEB APP</span>
-                  </div>
+            <!-- Dự án 2 -->
+            <article class="work-item" data-category="website">
+              <div class="work-media">
+                <img
+                  src="images/20_10.jpg"
+                  alt="Giao diện trang web chúc mừng 20/10"
+                  class="work-image"
+                  width="1200"
+                  height="675"
+                />
+                <div class="work-plate">
+                  <span class="plate-number">02</span>
+                  <span class="plate-label">20/10 GREETING WEB APP</span>
                 </div>
-                <div class="work-content">
-                  <div class="work-meta">
-                    Website · HTML5 · CSS3 · JavaScript
-                  </div>
-                  <h3 class="work-title">Thiệp Chúc Mừng 20/10 Trực Tuyến</h3>
-                  <p class="work-excerpt">
-                    Mục tiêu: Tạo trang thiệp chúc mừng trực tuyến có hiệu ứng
-                    nhẹ nhàng để gửi tặng các bạn nữ và mở xem thuận tiện trên
-                    điện thoại.
-                  </p>
-                  <p class="work-role">
-                    <strong>Vai trò &amp; Công việc:</strong> Thực hiện độc lập
-                    — lên ý tưởng giao diện, hiệu ứng hiển thị và xuất bản lên
-                    GitHub Pages.
-                  </p>
-                  <p class="work-role">
-                    <strong>Công nghệ sử dụng:</strong> HTML5, CSS3, JavaScript,
-                    GitHub Pages
-                  </p>
-                  <div class="work-actions">
-                    <a
-                      href="https://lethuan310333.github.io/20_10cuachiem/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="work-link"
-                      >Xem chi tiết↗</a
-                    >
-                  </div>
+              </div>
+              <div class="work-content">
+                <div class="work-meta">
+                  Website · HTML5 · Tailwind CSS · JavaScript
                 </div>
-              </article>
+                <h3 class="work-title">Thiệp Chúc Mừng 20/10 Trực Tuyến</h3>
+                <p class="work-excerpt">
+                  Mục tiêu: Tạo trang thiệp chúc mừng trực tuyến có hiệu ứng nhẹ
+                  nhàng để gửi tặng các bạn nữ và mở xem thuận tiện trên điện
+                  thoại.
+                </p>
+                <p class="work-role">
+                  <strong>Vai trò &amp; Công việc:</strong> Thực hiện độc lập —
+                  lên ý tưởng giao diện, hiệu ứng hiển thị và xuất bản lên
+                  GitHub Pages.
+                </p>
+                <p class="work-role">
+                  <strong>Công nghệ sử dụng:</strong> HTML5, Tailwind CSS (CDN),
+                  JavaScript, API, GitHub Pages
+                </p>
+                <div class="work-actions">
+                  <button
+                    type="button"
+                    class="work-trigger"
+                    data-project="greeting"
+                  >
+                    Xem chi tiết
+                  </button>
+                  <a
+                    href="https://lethuan310333.github.io/20_10cuachiem/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="work-link"
+                    >Xem Demo ↗</a
+                  >
+                </div>
+              </div>
+            </article>
 
-              <!-- Dự án 3: Java OOP -->
-              <article class="work-item" data-category="application">
-                <div class="work-media work-compact">
-                  <img
-                    src="images/oop.png"
-                    alt="Sơ đồ lớp và minh họa bài tập Quản lý Ứng viên bằng Java OOP"
-                    class="work-image"
-                  />
-                  <div class="work-plate">
-                    <span class="plate-number">03</span>
-                    <span class="plate-label">JAVA OOP · CANDIDATE SYSTEM</span>
-                  </div>
+            <!-- Dự án 3 -->
+            <article class="work-item" data-category="application">
+              <div class="work-media">
+                <img
+                  src="images/oop.jpg"
+                  alt="Sơ đồ lớp và minh họa bài tập Quản lý Ứng viên bằng Java OOP"
+                  class="work-image"
+                  width="1200"
+                  height="675"
+                />
+                <div class="work-plate">
+                  <span class="plate-number">03</span>
+                  <span class="plate-label">JAVA OOP · CANDIDATE SYSTEM</span>
                 </div>
-                <div class="work-content">
-                  <div class="work-meta">
-                    Ứng dụng · Java OOP · Kế thừa &amp; Đa hình · GitHub
-                  </div>
-                  <h3 class="work-title">
-                    Ứng dụng Quản lý Ứng viên (Java OOP)
-                  </h3>
-                  <p class="work-excerpt">
-                    Mục tiêu: Tổ chức chương trình quản lý hồ sơ ứng viên theo
-                    mô hình hướng đối tượng với các nhóm ứng viên khác nhau, hỗ
-                    trợ quản lý và thao tác dữ liệu.
-                  </p>
-                  <p class="work-role">
-                    <strong>Vai trò &amp; Công việc:</strong> Thực hiện cá nhân
-                    — thiết kế các lớp đối tượng, cài đặt kế thừa – đa hình,
-                    quản lý danh sách và đẩy mã nguồn lên GitHub.
-                  </p>
-                  <p class="work-role">
-                    <strong>Công nghệ sử dụng:</strong> Java (OOP), GitHub
-                  </p>
-                  <div class="work-actions">
-                    <a
-                      href="https://github.com/lethuan310333/QuanLiUngCuVien.git"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="work-link"
-                      >Xem chi tiết ↗</a
-                    >
-                  </div>
+              </div>
+              <div class="work-content">
+                <div class="work-meta">
+                  Ứng dụng · Java OOP · Kế thừa &amp; Đa hình · GitHub
                 </div>
-              </article>
-            </div>
+                <h3 class="work-title">
+                  Ứng dụng Quản lý Ứng viên (Java OOP)
+                </h3>
+                <p class="work-excerpt">
+                  Mục tiêu: Tổ chức chương trình quản lý hồ sơ ứng viên theo mô
+                  hình hướng đối tượng với các nhóm ứng viên khác nhau, hỗ trợ
+                  quản lý và thao tác dữ liệu.
+                </p>
+                <p class="work-role">
+                  <strong>Vai trò &amp; Công việc:</strong> Thực hiện cá nhân —
+                  thiết kế các lớp đối tượng, cài đặt kế thừa – đa hình, quản lý
+                  danh sách và đẩy mã nguồn lên GitHub.
+                </p>
+                <p class="work-role">
+                  <strong>Công nghệ sử dụng:</strong> Java (OOP), GitHub
+                </p>
+                <div class="work-actions">
+                  <button
+                    type="button"
+                    class="work-trigger"
+                    data-project="oop"
+                  >
+                    Xem chi tiết
+                  </button>
+                  <a
+                    href="https://github.com/lethuan310333/QuanLiUngCuVien"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="work-link"
+                    >Mã nguồn ↗</a
+                  >
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </section>
 
       <!-- 04. HÀNH TRÌNH -->
-      <section class="section journey" id="journey">
+      <section class="section" id="journey">
         <div class="container">
           <div class="journey-layout">
             <div class="journey-sticky">
@@ -430,31 +504,30 @@
 
             <div class="timeline-stream">
               <article class="milestone">
-                <div class="milestone-period">2025 — Hiện tại</div>
+                <div class="milestone-period">09/2025 — 12/2025</div>
                 <div class="milestone-detail">
-                  <h3>Sinh viên Ngành Công nghệ Thông tin</h3>
+                  <h3>Nhập học Ngành Công nghệ Thông tin</h3>
                   <p class="milestone-org">
                     Trường Đại học Sư phạm Kỹ thuật — Đại học Đà Nẵng
                   </p>
-                  <p>
-                    Xây dựng nền tảng vững chắc về cấu trúc dữ liệu, giải thuật,
-                    cơ sở dữ liệu quan hệ và kỹ thuật phát triển giao diện web
-                    chuẩn mực.
+                  <p class="milestone-desc">
+                    Bắt đầu chương trình đào tạo chuyên ngành Công nghệ Thông
+                    tin (khóa 2025 – 2030), làm quen môi trường đại học và đặt
+                    những viên gạch đầu tiên cho tư duy lập trình bài bản.
                   </p>
                 </div>
               </article>
 
               <article class="milestone">
-                <div class="milestone-period">09/2025 — 05/2026</div>
+                <div class="milestone-period">01/2026 — 05/2026</div>
                 <div class="milestone-detail">
-                  <h3>Bắt đầu ngành CNTT &amp; Nền tảng lập trình</h3>
+                  <h3>Nền tảng lập trình C &amp; Nhập môn CSDL</h3>
                   <p class="milestone-org">
                     Trường Đại học Sư phạm Kỹ thuật — Đại học Đà Nẵng
                   </p>
-                  <p>
-                    Nhập học chuyên ngành Công nghệ Thông tin, làm quen với lập
-                    trình C, cấu trúc dữ liệu – giải thuật và những kiến thức
-                    nhập môn về cơ sở dữ liệu.
+                  <p class="milestone-desc">
+                    Thực hành lập trình C, cấu trúc dữ liệu – giải thuật và tiếp
+                    cận những kiến thức nhập môn về cơ sở dữ liệu quan hệ.
                   </p>
                 </div>
               </article>
@@ -462,27 +535,27 @@
               <article class="milestone">
                 <div class="milestone-period">09/2026 — 10/2026</div>
                 <div class="milestone-detail">
-                  <h3>Tiếp tục với Lập trình hướng đối tượng &amp; CSDL</h3>
+                  <h3>Lập trình hướng đối tượng &amp; CSDL</h3>
                   <p class="milestone-org">
                     Trường Đại học Sư phạm Kỹ thuật — Đại học Đà Nẵng
                   </p>
-                  <p>
+                  <p class="milestone-desc">
                     Học lập trình hướng đối tượng với Java và thiết kế, xử lý cơ
-                    sở dữ liệu trên SQL Server, đồng thời rèn thói quen tự sắp
-                    xếp hợp lý giữa lịch học trên trường và các kế hoạch cá
-                    nhân.
+                    sở dữ liệu trên SQL Server; hoàn thành bài tập Quản lý Ứng
+                    viên bằng Java OOP.
                   </p>
                 </div>
               </article>
+
               <article class="milestone">
                 <div class="milestone-period">11/2026 — Nay</div>
                 <div class="milestone-detail">
                   <h3>Thiết kế Web &amp; Định hướng tiếp theo</h3>
                   <p class="milestone-org">Môn học &amp; Dự án thực hành</p>
-                  <p>
-                    Áp dụng kiến thức môn Thiết kế Web với HTML5 và CSS3 để tự
-                    tay dựng trang Portfolio cá nhân, đồng thời chuẩn bị cho các
-                    bài tập lớn về Cơ sở dữ liệu và Java trong thời gian tới.
+                  <p class="milestone-desc">
+                    Áp dụng kiến thức môn Thiết kế Web với HTML5, CSS3 và
+                    JavaScript thuần để tự dựng trang Portfolio cá nhân, đồng
+                    thời chuẩn bị cho các bài tập lớn về Cơ sở dữ liệu và Java.
                   </p>
                 </div>
               </article>
@@ -492,12 +565,12 @@
       </section>
 
       <!-- 05. LIÊN HỆ -->
-      <section class="section contact" id="contact">
+      <section class="section" id="contact">
         <div class="container contact-layout">
-          <div class="contact-editorial">
+          <div>
             <div class="section-index">05 — Liên hệ</div>
             <h2 class="section-heading">
-              Cùng trao đổi &amp; <em> kết nối.</em>
+              Cùng trao đổi &amp; <em>kết nối.</em>
             </h2>
             <p class="contact-lead">
               Nếu bạn muốn góp ý về bài tập, trao đổi kiến thức chuyên ngành
@@ -506,26 +579,26 @@
             </p>
 
             <div class="contact-channels">
-              <div class="channel-item">
+              <div>
                 <span class="channel-label">Thư điện tử</span>
                 <a href="mailto:lethuan3103@gmail.com" class="channel-link">
                   lethuan3103@gmail.com
                 </a>
               </div>
-              <div class="channel-item">
+              <div>
                 <span class="channel-label">Hồ sơ trực tuyến</span>
                 <div class="channel-links-row">
                   <a
                     href="https://github.com/lethuan310333"
                     target="_blank"
-                    rel="noopener"
+                    rel="noopener noreferrer"
                   >
                     GitHub ↗
                   </a>
                   <a
                     href="https://www.linkedin.com/in/ph%C3%BA-thu%E1%BA%ADn-133284194"
                     target="_blank"
-                    rel="noopener"
+                    rel="noopener noreferrer"
                   >
                     LinkedIn ↗
                   </a>
@@ -602,13 +675,13 @@
               <a
                 href="https://github.com/lethuan310333"
                 target="_blank"
-                rel="noopener"
+                rel="noopener noreferrer"
                 >GitHub</a
               >
               <a
                 href="https://www.linkedin.com/in/ph%C3%BA-thu%E1%BA%ADn-133284194"
                 target="_blank"
-                rel="noopener"
+                rel="noopener noreferrer"
                 >LinkedIn</a
               >
             </div>
@@ -631,13 +704,52 @@
       </div>
     </footer>
 
-    <!-- CỬA SỔ XEM CHI TIẾT DỰ ÁN (MODAL) -->
+    <!-- HỘP THOẠI CHI TIẾT DỰ ÁN -->
     <div class="modal-backdrop" id="case-modal">
-      <div class="modal-panel">
-        <button type="button" class="modal-close" id="modal-close">
-          Đóng ×
-        </button>
-        <div class="modal-body" id="modal-body"></div>
+      <div class="modal-panel" id="modal-panel">
+        <div class="modal-top">
+          <p class="modal-kicker" id="modal-kicker"></p>
+          <button type="button" class="modal-close" id="modal-close">
+            Đóng ×
+          </button>
+        </div>
+        <h2 class="modal-heading" id="modal-title"></h2>
+
+        <div class="modal-block">
+          <h3>1. Nguồn gốc &amp; Mức độ hoàn thiện</h3>
+          <p id="modal-origin"></p>
+        </div>
+        <div class="modal-block">
+          <h3>2. Bài toán cần giải quyết</h3>
+          <p id="modal-problem"></p>
+        </div>
+        <div class="modal-block">
+          <h3>3. Các chức năng chính</h3>
+          <ul class="modal-list" id="modal-features"></ul>
+        </div>
+        <div class="modal-block">
+          <h3>4. Đóng góp cá nhân</h3>
+          <p id="modal-contribution"></p>
+        </div>
+        <div class="modal-block">
+          <h3>5. Khó khăn &amp; Cách xử lý</h3>
+          <p id="modal-challenges"></p>
+        </div>
+        <div class="modal-block">
+          <h3>6. Kết quả / Bài học rút ra</h3>
+          <p id="modal-result"></p>
+        </div>
+
+        <div class="modal-footer-actions">
+          <a
+            href="https://github.com/lethuan310333"
+            id="modal-link"
+            class="work-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Xem mã nguồn ↗</a
+          >
+        </div>
       </div>
     </div>
 
