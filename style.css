@@ -571,8 +571,8 @@ img {
 
 .work-media {
   display: flex;
-  min-height: 320px;
-  background-color: #e5e1d7;
+  flex-direction: column;
+  background-color: #eae6dc;
   border-style: solid;
   border-color: #dcd7cb;
   border-width: 0 1px 0 0;
@@ -581,42 +581,42 @@ img {
 
 .work-image {
   width: 100%;
+  height: 320px;
   flex: 1;
-  min-width: 0;
-  height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
+  padding: 12px;
 }
 
 .work-plate {
-  width: 110px;
-  flex-shrink: 0;
+  width: 100%;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 12px 8px;
-  border-style: solid;
-  border-color: #dcd7cb;
-  border-width: 0 0 0 1px;
+  gap: 12px;
+  padding: 12px 20px;
+  background-color: #e5e1d7;
+  border-left: none;
+  border-top: 1px solid #dcd7cb;
 }
 
 .plate-number {
   font-family: "Playfair Display", Georgia, serif;
   font-style: italic;
-  font-size: 36px;
+  font-size: 22px;
   color: #87917a;
   line-height: 1;
-  margin-bottom: 10px;
+  margin-bottom: 0;
 }
 
 .plate-label {
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 600;
-  line-height: 1.45;
-  letter-spacing: 1px;
+  line-height: 1.4;
+  letter-spacing: 1.2px;
   color: #5c655f;
+  text-align: right;
 }
 
 .work-content {
@@ -1221,10 +1221,19 @@ body.dark-mode .menu-btn span {
 
 body.dark-mode .portrait-frame,
 body.dark-mode .skill-level,
-body.dark-mode .work-media,
 body.dark-mode .form-notice {
   background-color: #29322c;
   border-color: #343f38;
+}
+
+body.dark-mode .work-media {
+  background-color: #262f29;
+  border-color: #343f38;
+}
+
+body.dark-mode .work-plate {
+  background-color: #212824;
+  border-top-color: #343f38;
 }
 
 body.dark-mode .section-index,
@@ -1399,13 +1408,13 @@ body.dark-mode .site-footer {
   }
 
   .work-media {
-    height: 260px;
-    min-height: 0;
+    height: auto;
     border-width: 0 0 1px 0;
   }
 
   .work-image {
-    height: 260px;
+    height: 300px;
+    flex: none;
   }
 
   .work-content {
@@ -1556,29 +1565,13 @@ body.dark-mode .site-footer {
     font-size: 12px;
   }
 
-  .work-media {
-    flex-direction: column;
-    height: auto;
-  }
-
   .work-image {
-    width: 100%;
-    height: 200px;
-    flex: none;
+    height: 220px;
+    padding: 10px;
   }
 
   .work-plate {
-    width: 100%;
-    flex-direction: row;
-    justify-content: space-between;
-    gap: 12px;
-    padding: 12px 18px;
-    border-width: 1px 0 0 0;
-  }
-
-  .plate-number {
-    font-size: 24px;
-    margin-bottom: 0;
+    padding: 10px 16px;
   }
 
   .timeline-stream {
